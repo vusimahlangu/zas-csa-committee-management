@@ -1,0 +1,9 @@
+ZASCSA eMbalenhle Committee Portal — v1.2 TEST handoff
+
+- Test schema seeds nine generic Demo Member records, not real committee names or phone numbers.
+- Unused hard-coded committee contact roster has been removed from the frontend source.
+- The application reads committee profiles from Supabase after individual authentication.
+- The project screenshot supplied by the user shows Supabase Central EU (Frankfurt), eu-central-1. The region cannot be changed in place. Keep this as a test environment until the Church approves cross-border data processing under POPIA section 72, reviews Supabase's DPA, and approves the privacy notice and access policy.
+- Full npm production build and live Supabase integration have not yet been run in the user's Windows environment.
+- No live website has been deployed.
+- Never place Supabase service-role/secret keys in frontend env vars or GitHub. Use only the publishable key.

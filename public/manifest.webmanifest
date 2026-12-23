@@ -1,0 +1,10 @@
+{
+  "name": "ZASCSA eMbalenhle Committee Portal",
+  "short_name": "ZASCSA Portal",
+  "description": "Secure Church committee finance and departmental accountability portal",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#09264e",
+  "icons": [{ "src": "/church-logo.jpg", "sizes": "any", "type": "image/jpeg", "purpose": "any" }]
+}

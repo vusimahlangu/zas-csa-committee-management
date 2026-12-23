@@ -1,0 +1,10 @@
+﻿Member name,Department,Access role,Phone,Member email (to be completed),Supabase Auth user UUID (to be completed),Invitation status
+Demo Member 01,"Administration, Records & Communications",secretary,,,,
+Demo Member 02,Finance & Treasury Management,finance,,,,
+Demo Member 03,Financial Oversight & Budget Control,oversight,,,,
+Demo Member 04,"Transport, Trips & Logistics",member,,,,
+Demo Member 05,"Property, Maintenance & Repairs",member,,,,
+Demo Member 06,Programmes & Events,member,,,,
+Demo Member 07,Church Uniform & Regalia,member,,,,
+Demo Member 08,"Purchasing, Supplies & Inventory",member,,,,
+Demo Member 09,"Leadership, Governance & Church Affairs",president,,,,
